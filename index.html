@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="Nos objectifs">
+<title>Nos objectifs 2027</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e7c74'/%3E%3Cpath d='M8 17l6 6 11-14' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&display=swap">
+<style>
+:root{--plane:#eff4f3;--card:#fff;--ink:#12302e;--ink2:#53706d;--line:#dbe5e3;--track:#dfeae8;--acc:#0e7c74;--accsoft:#d5ece8;--onacc:#fff;--sun:#f2a600;--good:#006c10;--warn:#8a5a00;--bad:#b32a2b;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--plane:#0b1514;--card:#142220;--ink:#e6f1ef;--ink2:#9bb3b0;--line:#263a37;--track:#263a37;--acc:#3fb8ab;--accsoft:#1c3f3b;--onacc:#06201d;--sun:#e0a020;--good:#53c556;--warn:#f0b544;--bad:#ff8f8f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0;font-weight:700}
+h1{font-size:28px}h2{font-size:20px;margin:28px 0 10px}h3{font-size:17px}
+p{margin:0}.s{color:var(--ink2);font-size:14px}
+main{max-width:680px;margin:auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom))}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px;padding-top:env(safe-area-inset-top)}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.btn{background:var(--acc);color:var(--onacc);border-radius:12px;padding:12px 18px;font-weight:600;min-height:46px}
+.btn.alt{background:var(--accsoft);color:var(--ink)}
+.btn.danger{background:none;color:var(--bad)}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.plus{width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;flex:none}
+.list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{padding:14px;border-top:1px solid var(--line)}.row:first-child{border-top:0}
+.top{display:flex;align-items:center;gap:12px}
+.txt{flex:1;min-width:0;text-align:left;padding:0}
+.txt b{display:block;font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.st{font-size:13px;font-weight:600;white-space:nowrap}
+.st.good{color:var(--good)}.st.warn{color:var(--warn)}.st.bad{color:var(--bad)}.st.na{color:var(--ink2);font-weight:500}
+.year{display:flex;gap:2px;margin-top:10px}
+.year i{flex:1;height:12px;border-radius:2px;background:var(--track)}
+.year i.met{background:var(--acc)}.year i.part{background:linear-gradient(to top,var(--acc) 45%,var(--track) 45%)}
+.year i.cur{box-shadow:0 0 0 2px var(--sun)}.year i.miss{background:none;border:1px solid var(--ink2);opacity:.55}
+.bar{position:relative;height:12px;border-radius:4px;background:var(--track);margin-top:10px}
+.bar i{display:block;height:100%;border-radius:4px;background:var(--acc)}
+.bar u{position:absolute;top:-4px;width:3px;height:20px;border-radius:2px;background:var(--sun)}
+.hero{background:var(--acc);color:var(--onacc);border-radius:20px;padding:18px}
+.hero .big{font:700 40px/1 "Bricolage Grotesque",system-ui;margin:6px 0}
+.note{background:var(--accsoft);border-radius:14px;padding:12px 14px;margin:0 0 16px;font-size:14px}
+.note button{text-decoration:underline;font-weight:600;padding:6px 0;margin-right:14px}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;max-width:136px;padding:8px 2px;font-size:12px;color:var(--ink2);display:grid;justify-items:center;gap:2px;min-height:56px}
+nav button[aria-current]{color:var(--acc);font-weight:700}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);width:100%;max-width:560px;border-radius:20px 20px 0 0;margin:auto auto 0;max-height:92dvh;overflow:auto}
+@media(min-width:620px){dialog{border-radius:20px;margin:auto}}
+dialog::backdrop{background:#0009}
+.sheet{padding:18px 18px calc(18px + env(safe-area-inset-bottom));display:grid;gap:14px}
+label{display:grid;gap:5px;font-size:14px;font-weight:600}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--ink2);border-radius:10px;background:var(--plane);font-size:16px;font-weight:400;min-height:46px}
+textarea{min-height:84px;resize:vertical}
+[hidden]{display:none!important}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;margin-bottom:16px}
+.tabs button{flex:1;padding:10px 4px;border-radius:10px;background:var(--card);border:1px solid var(--line);min-height:44px}
+.tabs button[aria-pressed=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc);font-weight:700}
+.carte{display:grid;grid-template-columns:1fr 92px 72px 40px;gap:6px;align-items:end}
+.carte label{font-size:12px}.carte input{padding:9px 8px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px 6px;white-space:nowrap;text-align:right;border-top:1px solid var(--line)}th{font-size:13px;color:var(--ink2);font-weight:500}td:first-child,th:first-child{text-align:left;padding-left:14px;white-space:normal}td:last-child,th:last-child{padding-right:14px}tr:first-child>*{border-top:0}
+.chart{padding:14px}.chart svg{display:block;width:100%;height:auto;overflow:visible}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--plane);padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;max-width:90vw}
+#toast.on{opacity:1}
+.login{max-width:380px;margin:12vh auto;display:grid;gap:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{nav,.noprint,.plus{display:none!important}body{background:#fff}main{padding:0}}
+</style>
+</head>
+<body>
+<main id="app" aria-live="off"><p class="s">Chargement…</p></main>
+<nav id="nav" hidden></nav>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script type="module">
+/* ---------- Objectifs ---------- */
+const AN=2027, DEBUT='2027-01-01', FIN='2027-12-31', LOT=14;
+const FREQ={sem:'par semaine',mois:'par mois',bi:'aux deux mois',tri:'par trimestre'};
+const HAB0=[
+ {id:'souper',nom:'Souper tous ensemble',f:'sem',n:3,grp:'famille',visee:'3 à 4 fois par semaine'},
+ {id:'activite',nom:'Activité en famille',f:'sem',n:1,grp:'famille',ex:'Jeu de société, bricolage…'},
+ {id:'bouger',nom:'Bouger ensemble',f:'sem',n:1,grp:'famille',ex:'Marche, piscine, patin…'},
+ {id:'cinema',nom:'Soirée cinéma',f:'mois',n:1,grp:'famille',ex:'Quel film ?'},
+ {id:'sortie',nom:'Sortie familiale',f:'tri',n:1,grp:'famille',ex:'Où êtes-vous allés ?'},
+ {id:'parents',nom:'Sortie des parents',f:'bi',n:1,grp:'couple',ex:'Où êtes-vous allés ?'},
+ {id:'budget',nom:'Bilan budget à deux',f:'mois',n:1,grp:'couple',ex:'Décisions prises'},
+ {id:'projet',nom:'Projet maison',f:'tri',n:1,grp:'couple',ex:'Quel projet est terminé ?'},
+ {id:'livre',nom:'Un livre lu',qui:'Ferry',f:'tri',n:1,grp:'perso',ex:'Titre du livre'},
+ {id:'sansecran',nom:'Soirée sans écran',qui:'Ferry',f:'sem',n:2,grp:'perso'}
+];
+// HAB et TOT réunissent les objectifs de départ et ceux que vous créez dans l'app.
+let HAB=HAB0,TOT=[];
+const QUI=['Ferry','Dominique'];
+const EPA=[{id:'epargne',nom:'Économies',but:5200},{id:'celi',nom:'CELI de Ferry',but:5000},{id:'reer',nom:'REER de Dominique',but:4500}];
+const REG0={cartes:[{id:'c1',nom:'Cartes de crédit (total)',depart:12000,taux:null}],debut:{epargne:0,celi:0,reer:0},ecranCible:null,membres:{}};
+
+/* ---------- Dates et formats ---------- */
+const U=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10))/864e5;
+const D=n=>new Date(n*864e5).toISOString().slice(0,10);
+const p2=n=>String(n).padStart(2,'0');
+let dateEssai=null;
+const reel=()=>{const d=new Date();return dateEssai||`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`};
+const auj=()=>{const r=reel();return r<DEBUT?DEBUT:r>FIN?FIN:r};
+const $$=n=>new Intl.NumberFormat('fr-CA',{style:'currency',currency:'CAD',maximumFractionDigits:0}).format(Math.abs(n)<.5?0:n);
+const dt=(s,o={day:'numeric',month:'long'})=>new Intl.DateTimeFormat('fr-CA',{...o,timeZone:'UTC'}).format(U(s)*864e5).replace(/(^| )1 (?=[a-zéû])/,'$11er ');
+const hm=m=>m<60?`${Math.round(m)} min`:`${Math.floor(Math.round(m)/60)} h ${p2(Math.round(m)%60)}`;
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nb=v=>{const x=parseFloat(String(v).replace(/[\s\u00a0\u202f$%]/g,'').replace(',','.'));return isFinite(x)?x:null};
+const pl=(n,m)=>`${n} ${m}${n>1?'s':''}`;
+
+/* ---------- Périodes ---------- */
+// Les semaines vont du lundi au dimanche; la première complète débute le 4 janvier 2027.
+function periodes(f){
+ if(f==='sem')return Array.from({length:52},(_,i)=>{const a=U('2027-01-04')+7*i;return{a:D(a),b:D(a+6)}});
+ const k={mois:1,bi:2,tri:3}[f];
+ return Array.from({length:12/k},(_,i)=>({a:`${AN}-${p2(i*k+1)}-01`,b:D(Date.UTC(AN,(i+1)*k,0)/864e5)}));
+}
+const PER=Object.fromEntries(Object.keys(FREQ).map(f=>[f,periodes(f)]));
+
+/* ---------- Calculs ---------- */
+let R=structuredClone(REG0), L=[], moi=null;
+const parDate=(a,b)=>a.date<b.date?-1:a.date>b.date?1:(a.cree||0)-(b.cree||0);
+const de=t=>L.filter(e=>e.type===t).sort(parDate);
+function bilanHab(h,du=DEBUT,au=FIN){
+ const T=auj(),es=de(h.id),commence=reel()>=DEBUT;
+ const ps=PER[h.f].filter(p=>p.a>=du&&p.a<=au).map(p=>{const c=es.filter(e=>e.date>=p.a&&e.date<=p.b).length;
+  return{...p,c,met:c>=h.n,passe:reel()>p.b&&p.a>=(h.depuis||DEBUT),cours:commence&&T>=p.a&&T<=p.b}});
+ const cur=ps.find(p=>p.cours),faits=ps.filter(p=>p.met).length,dus=ps.filter(p=>p.passe||p.met).length;
+ const r=dus?faits/dus:null;
+ return{ps,cur,faits,dus,total:es.filter(e=>e.date>=du&&e.date<=au).length,
+  st:r===null?['na',commence?'Ça commence':'Dès janvier']:r>=.8?['good','✓ En bonne voie']:r>=.5?['warn','! À surveiller']:['bad','↓ À relancer']};
+}
+const solde=(id,dep,d=FIN)=>{const x=de('solde').filter(e=>e.compte===id&&e.date<=d);return x.length?x[x.length-1].montant:dep};
+const nPaies=()=>Math.max(1,Math.floor((U(FIN)-U(auj()))/LOT));
+const ecoule=()=>reel()<DEBUT?0:(U(auj())-U(DEBUT))/(U(FIN)-U(DEBUT));
+function etatArgent(p,t=ecoule()){
+ if(p>=1)return['good','✓ Atteint'];
+ if(t<.04)return['na',reel()<DEBUT?'Dès janvier':'Ça commence'];
+ const d=p-t;return d>.03?['good','↑ En avance']:d>-.05?['good','✓ Dans les temps']:d>-.15?['warn','! Un peu en retard']:['bad','↓ En retard'];
+}
+function dette(d=FIN){
+ const cs=R.cartes.map(c=>({...c,solde:solde(c.id,c.depart,d)}));
+ const dep=cs.reduce((s,c)=>s+c.depart,0),cur=cs.reduce((s,c)=>s+c.solde,0),n=nPaies();
+ const vers=cs.reduce((s,c)=>{const i=(c.taux||0)/2600;return s+(c.solde<=0?0:i?c.solde*i/(1-(1+i)**-n):c.solde/n)},0);
+ return{cs,dep,cur,p:dep?(dep-cur)/dep:1,vers};
+}
+function epargne(d=FIN){return EPA.map(a=>{const dep=R.debut[a.id]||0,cur=solde(a.id,dep,d);
+ return{...a,dep,cur,p:a.but<=dep?(cur>=a.but?1:0):Math.max(0,(cur-dep)/(a.but-dep)),vers:Math.max(0,a.but-cur)/nPaies()}})}
+function bilanTot(o,du=DEBUT,au=FIN){
+ const es=de(o.id).filter(e=>e.date>=du&&e.date<=au),v=es.reduce((s,e)=>s+(+e.montant||0),0),p=v/o.but;
+ const a=U(o.depuis||DEBUT),t=reel()<DEBUT?0:Math.min(1,Math.max(0,(U(auj())-a)/Math.max(1,U(FIN)-a)));
+ return{v,p,t,st:etatArgent(p,t)};
+}
+function ecran(){
+ const m=de('ecran'),pre=m[0]?.montant,der=m[m.length-1]?.montant;
+ const cible=R.ecranCible||(pre?Math.max(5,Math.round(pre*.75/5)*5):null);
+ return{m,pre,der,cible,propose:!R.ecranCible&&!!pre,st:der==null?['na','À mesurer']:der<=cible?['good','✓ Cible atteinte']:der<pre?['warn','! En baisse']:['bad','↓ À relancer']};
+}
+
+/* ---------- Stockage : Firebase ou essai local ---------- */
+const CFG=window.FIREBASE_CONFIG||{},ESSAI=!CFG.apiKey;
+let store;
+function recevoir(docs){
+ const r=docs.find(d=>d.id==='reglages')||{};
+ R={...structuredClone(REG0),...r,debut:{...REG0.debut,...r.debut},membres:r.membres||{}};
+ L=docs.filter(d=>d.id!=='reglages');
+ const ob=L.filter(d=>d.type==='objectif').sort((a,b)=>(a.cree||0)-(b.cree||0)).map(d=>({...d,perso:true,grp:d.qui==='Famille'?'famille':'perso'}));
+ HAB=[...HAB0,...ob.filter(o=>o.genre==='hab'&&FREQ[o.f])];TOT=ob.filter(o=>o.genre==='total');dessiner();
+}
+function local(){
+ let m={};const K='objectifs2027';
+ try{m=JSON.parse(localStorage.getItem(K))||{}}catch{}
+ const maj=()=>{if(!dateEssai)try{localStorage.setItem(K,JSON.stringify(m))}catch{}recevoir(Object.entries(m).map(([id,d])=>({...d,id})))};
+ let garde=null;
+ return{maj,set(id,d,fusion){m[id]=fusion?{...m[id],...d}:d;maj()},del(id){delete m[id];maj()},
+  exemple(){garde=m;const x=donneesExemple();dateEssai=x.jour;m=x.docs;maj()},fin(){dateEssai=null;m=garde||{};maj()}};
+}
+async function enLigne(){
+ const V='https://www.gstatic.com/firebasejs/13.5.1/';
+ const [A,B,C]=await Promise.all([import(V+'firebase-app.js'),import(V+'firebase-auth.js'),import(V+'firebase-firestore.js')]);
+ const app=A.initializeApp(CFG),auth=B.getAuth(app);
+ const db=C.initializeFirestore(app,{localCache:C.persistentLocalCache({tabManager:C.persistentMultipleTabManager()})});
+ const col=C.collection(db,'objectifs2027'),err=e=>{console.error(e);dire(e.code==='permission-denied'?'Refusé : vérifiez les règles Firestore.':'Non enregistré : '+(e.code||e.message))};
+ store={set:(id,d,fusion)=>C.setDoc(C.doc(col,id),d,fusion?{merge:true}:{}).catch(err),del:id=>C.deleteDoc(C.doc(col,id)).catch(err),
+  entrer:(c,m)=>B.signInWithEmailAndPassword(auth,c,m),sortir:()=>B.signOut(auth),oubli:c=>B.sendPasswordResetEmail(auth,c)};
+ let stop;
+ B.onAuthStateChanged(auth,u=>{stop?.();stop=null;moi=u?.uid||null;
+  if(!u){L=[];return connexion()}
+  stop=C.onSnapshot(col,s=>recevoir(s.docs.map(d=>({...d.data(),id:d.id}))),e=>{
+   $('app').innerHTML=`<div class="login"><h1>Accès refusé</h1><p>${e.code==='permission-denied'?'Ce compte ne figure pas dans les règles Firestore. Vérifiez les deux UID (README, étape 3).':E(e.message)}</p><button class="btn" data-a="sortir">Changer de compte</button></div>`;$('nav').hidden=true});
+ });
+}
+
+/* ---------- Affichage ---------- */
+const $=id=>document.getElementById(id);
+let quiVu=null,page='accueil',tri='T1',triChoisi=false;
+const ic={accueil:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',argent:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/>',famille:'<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M16 14c3 0 6 2 6 5"/>',perso:'<path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>',bilan:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',plus:'<path d="M12 5v14M5 12h14"/>',reg:'<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>'};
+const I=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ic[n]}</svg>`;
+const st=s=>`<span class="st ${s[0]}">${s[1]}</span>`;
+const bar=(p,t)=>`<div class="bar" role="img" aria-label="${Math.round(p*100)} %"><i style="width:${Math.min(100,Math.max(0,p*100))}%"></i>${t>0&&t<1?`<u style="left:calc(${t*100}% - 1px)"></u>`:''}</div>`;
+const bande=b=>`<div class="year" role="img" aria-label="${b.faits} périodes réussies sur ${b.ps.length}">${b.ps.map(p=>`<i class="${p.met?'met':p.c?'part':p.passe?'miss':''} ${p.cours?'cur':''}"></i>`).join('')}</div>`;
+const nh=h=>E(h.nom)+(QUI.includes(h.qui)&&page!=='perso'?` (${h.qui})`:'');
+const qte=(v,o)=>new Intl.NumberFormat('fr-CA',{maximumFractionDigits:1}).format(v)+(o.unite?' '+E(o.unite):'');
+function ligneTot(o){const b=bilanTot(o);return `<div class="row"><div class="top"><button class="txt" data-a="detail" data-id="${o.id}"><b>${nh(o)}</b><span class="s num">${qte(b.v,o)} sur ${qte(o.but,o)}</span></button>${st(b.st)}<button class="plus" data-a="quantite" data-id="${o.id}" aria-label="Ajouter : ${nh(o)}">${I('plus')}</button></div>${bar(b.p,b.t)}</div>`}
+const NOMP={sem:'cette semaine',mois:'ce mois-ci',bi:'d’ici le ',tri:'d’ici le '};
+function ligneHab(h){const b=bilanHab(h),c=b.cur;
+ const reste=c?Math.max(0,h.n-c.c):0,quand=NOMP[h.f]+(h.f==='bi'||h.f==='tri'?(c?dt(c.b):''):'');
+ const txt=!c?(h.visee||`${h.n} ${FREQ[h.f]}`):reste?`${c.c} sur ${h.n} ${quand}`:`Fait : ${pl(c.c,'fois')} ${h.f==='sem'||h.f==='mois'?NOMP[h.f]:'pour cette période'}`.replace('foiss','fois');
+ return `<div class="row"><div class="top"><button class="txt" data-a="detail" data-id="${h.id}"><b>${nh(h)}</b><span class="s">${txt}</span></button>${st(b.st)}<button class="plus" data-a="ajout" data-id="${h.id}" aria-label="Ajouter : ${nh(h)}">${I('plus')}</button></div>${bande(b)}</div>`}
+const lh=f=>`<div class="list">${HAB.filter(f).map(ligneHab).join('')}</div>`;
+function ligneCompte(id,nom,sous,p,etat){return `<div class="row"><div class="top"><button class="txt" data-a="detail" data-id="solde:${id}"><b>${E(nom)}</b><span class="s num">${sous}</span></button>${etat?st(etat):''}<button class="plus" data-a="solde" data-id="${id}" aria-label="Mettre à jour : ${E(nom)}">${I('plus')}</button></div>${bar(p,ecoule())}</div>`}
+
+function tete(t,s){return `<header><div><h1>${t}</h1><p class="s">${s}</p></div><button class="icon noprint" data-a="reglages" aria-label="Réglages">${I('reg')}</button></header>`+
+ (ESSAI?`<div class="note noprint">${dateEssai?`<b>Données fictives</b>, comme si on était le ${dt(dateEssai)}.<br><button data-a="finex">Revenir à mes données</button>`:`<b>Mode essai</b> : rien n’est encore partagé entre vous deux.<br><button data-a="exemple">Voir avec des données fictives</button>`}</div>`:'')}
+
+const P={
+accueil(){
+ const d=dette(),e=epargne(),tot=[etatArgent(d.p),...e.map(a=>etatArgent(a.p)),...HAB.map(h=>bilanHab(h).st),ecran().st,...TOT.map(o=>bilanTot(o).st)];
+ const bon=tot.filter(s=>s[0]==='good').length,pasnote=tot.filter(s=>s[0]==='na').length,T=reel();
+ const avant=T<DEBUT,j=U(DEBUT)-U(T),v=d.vers+e.reduce((s,a)=>s+a.vers,0);
+ const sous=avant?`L’année commence dans ${pl(j,'jour')}`:T>FIN?'L’année est terminée':dt(T,{weekday:'long',day:'numeric',month:'long'});
+ return tete('Nos objectifs 2027',sous)+
+ `<section class="hero">${avant?`<p>À mettre de côté aux deux semaines, à vous deux</p><p class="big num">${$$(v)}</p><p>Dettes, économies, CELI et REER réunis.</p>`:
+  pasnote===tot.length?`<p>C’est parti</p><p class="big">${tot.length} objectifs</p><p>Touchez + dès qu’une chose est faite.</p>`:
+  `<p>Objectifs sur la bonne voie</p><p class="big num">${bon} sur ${tot.length}</p><p>${pasnote?`${pasnote} pas encore ${pasnote>1?'évalués':'évalué'}.`:bon===tot.length?'Tout avance. Bravo à vous deux.':'Voyez plus bas ce qui mérite un coup de pouce.'}</p>`}</section>
+ <h2>Cette semaine</h2>${lh(h=>h.f==='sem')}
+ <h2>L’argent</h2><div class="list"><div class="row"><button class="txt" data-a="page" data-id="argent" style="width:100%"><span class="top"><b style="flex:1">Dettes restantes : <span class="num">${$$(d.cur)}</span></b>${st(etatArgent(d.p))}</span>${bar(d.p,ecoule())}</button></div>
+ ${e.map(a=>`<div class="row"><button class="txt" data-a="page" data-id="argent" style="width:100%"><span class="top"><b style="flex:1">${a.nom} : <span class="num">${$$(a.cur)}</span></b>${st(etatArgent(a.p))}</span>${bar(a.p,ecoule())}</button></div>`).join('')}</div>
+ <h2>Ce mois-ci et ce trimestre</h2>${lh(h=>h.f!=='sem')}${TOT.length?`<h2>D’ici la fin de l’année</h2><div class="list">${TOT.map(ligneTot).join('')}</div>`:''}`},
+
+argent(){
+ const d=dette(),e=epargne(),n=nPaies(),ve=e.reduce((s,a)=>s+a.vers,0);
+ const actives=d.cs.filter(c=>c.solde>0),taux=actives.length>1&&actives.every(c=>c.taux!=null)?[...actives].sort((a,b)=>b.taux-a.taux)[0]:null;
+ return tete('L’argent','Le trait jaune montre où vous devriez être aujourd’hui.')+
+ `<section class="hero"><p>À viser aux deux semaines, à vous deux</p><p class="big num">${$$(d.vers+ve)}</p><p class="num">${$$(d.vers)} pour les dettes, ${$$(ve)} pour l’épargne, pendant ${pl(n,'période')} de paie.</p></section>
+ <h2>Dettes : ${$$(d.cur)} à rembourser</h2><div class="list">${d.cs.map(c=>ligneCompte(c.id,c.nom,`${$$(c.solde)} restants sur ${$$(c.depart)}${c.taux!=null?` à ${String(c.taux).replace('.',',')} %`:''}`,c.depart?(c.depart-c.solde)/c.depart:1,etatArgent(c.depart?(c.depart-c.solde)/c.depart:1))).join('')||'<div class="row s">Ajoutez vos cartes dans les réglages.</div>'}</div>
+ <p class="s" style="margin-top:8px">${taux?`Repère : une fois les paiements minimums faits, mettre l’extra sur <b>${E(taux.nom)}</b> (taux le plus élevé) réduit le plus les intérêts. `:actives.length&&actives.some(c=>c.taux==null)?'Entrez chaque carte et son taux dans les réglages pour savoir laquelle viser en premier. ':''}Le montant à viser ${actives.some(c=>c.taux)?'inclut une estimation des intérêts et ':'n’inclut pas les intérêts et '}suppose aucun nouvel achat laissé sur les cartes.</p>
+ <h2>Épargne</h2><div class="list">${e.map(a=>ligneCompte(a.id,a.nom,`${$$(a.cur)} sur ${$$(a.but)}${a.vers?` : ${$$(a.vers)} aux deux semaines`:''}`,a.p,etatArgent(a.p))).join('')}</div>
+ <h2>Au fil de l’année</h2>${courbes()}`},
+
+famille(){return tete('En famille','Chaque case est une période de l’année; le contour jaune, celle en cours.')+
+ `<h2 style="margin-top:0">Tous ensemble</h2>${lh(h=>h.grp==='famille')}${TOT.some(o=>o.qui==='Famille')?`<div class="list" style="margin-top:10px">${TOT.filter(o=>o.qui==='Famille').map(ligneTot).join('')}</div>`:''}<button class="btn alt noprint" style="margin-top:10px;width:100%" data-a="objectif" data-qui="Famille">Ajouter un objectif familial</button><h2>À deux</h2>${lh(h=>h.grp==='couple')}<h2>Souvenirs</h2>${souvenirs(DEBUT,FIN,12)}`},
+
+perso(){const c=ecran(),q=quiVu||R.membres[moi]||'Ferry',hs=HAB.filter(h=>h.qui===q),ts=TOT.filter(o=>o.qui===q);
+ return tete('Nos objectifs perso','Chacun choisit les siens; vous voyez les deux.')+
+ `<div class="tabs noprint">${QUI.map(x=>`<button data-a="qv" data-id="${x}" aria-pressed="${x===q}">${x}</button>`).join('')}</div>`+
+ (hs.length+ts.length?`<div class="list">${hs.map(ligneHab).join('')}${ts.map(ligneTot).join('')}</div>`:`<div class="list"><div class="row"><b style="font-weight:600">${q} n’a pas encore d’objectif.</b><p class="s">Par exemple : marcher 2 fois par semaine, ou lire 6 livres d’ici décembre.</p></div></div>`)+
+ `<button class="btn noprint" style="margin-top:12px;width:100%" data-a="objectif" data-qui="${q}">Ajouter un objectif pour ${q}</button>`+
+ (q!=='Ferry'?'':`<h2>Temps d’écran</h2><div class="list"><div class="row"><div class="top"><button class="txt" data-a="detail" data-id="ecran"><b>${c.der!=null?hm(c.der)+' par jour':'Aucune mesure'}</b><span class="s">${c.cible?`Cible : ${hm(c.cible)} par jour${c.propose?' (proposée : 25 % de moins que votre première mesure)':''}`:'Entrez la moyenne par jour affichée par votre téléphone.'}</span></button>${st(c.st)}<button class="plus" data-a="ecran" aria-label="Ajouter le temps d’écran">${I('plus')}</button></div></div>
+ ${c.m.length>1?`<div class="chart">${courbe(c.m.map(x=>[x.date,x.montant]),c.cible,hm,'Moyenne par jour')}</div>`:''}</div>
+ <p class="s" style="margin-top:8px">La cible se change dans les réglages.</p>`)},
+
+bilan(){
+ if(!triChoisi){tri=reel()>FIN||auj()>='2027-12-15'?'AN':'T'+Math.ceil(+auj().slice(5,7)/3)}
+ const an=tri==='AN',q=an?null:PER.tri[+tri[1]-1],a=an?DEBUT:q.a,b=an?FIN:q.b,avant=D(U(a)-1);
+ const fin=auj()<b?auj():b,futur=reel()<a,nom=an?'l’année 2027':'ce trimestre';
+ const d0=an||tri==='T1'?dette('2026-12-31'):dette(avant),d1=dette(fin),e0=epargne(a===DEBUT?'2026-12-31':avant),e1=epargne(fin);
+ if(a===DEBUT){d0.cur=d0.dep;e0.forEach(x=>x.cur=x.dep)}
+ const hs=HAB.map(h=>({h,b:bilanHab(h,a,b)})),w=L.find(x=>x.id==='bilan-'+tri)||{};
+ const sg=x=>(x>.5?'+':x<-.5?'−':'')+$$(Math.abs(x));
+ const ep0=e0.reduce((s,x)=>s+x.cur,0),ep1=e1.reduce((s,x)=>s+x.cur,0);
+ return tete(an?'Bilan de l’année':'Bilan du trimestre',`${dt(a)} au ${dt(b)} 2027`)+
+ `<div class="tabs noprint">${['T1','T2','T3','T4','AN'].map(t=>`<button data-a="tri" data-id="${t}" aria-pressed="${t===tri}">${t==='AN'?'Année':t}</button>`).join('')}</div>`+
+ (futur?`<div class="list"><div class="row">Ce bilan se remplira à partir du ${dt(a)}.</div></div>`:
+ `<section class="hero"><p>${reel()>b?'Pendant':'Jusqu’ici,'} ${nom}</p><p class="big num">${d0.cur-d1.cur>=0?$$(d0.cur-d1.cur):'+'+$$(d1.cur-d0.cur)}</p><p class="num">${d0.cur-d1.cur>=0?'de dettes remboursées':'de dettes en plus'}, et ${$$(ep1-ep0)} d’épargne ajoutée.</p></section>
+ <h2>L’argent</h2><div class="list"><table><tr><th>Compte</th><th>Début</th><th>${reel()>b?'Fin':'Maintenant'}</th><th>Écart</th></tr>${[...d1.cs.map((c,i)=>[c.nom,a===DEBUT?c.depart:d0.cs[i].solde,c.solde]),...e1.map((x,i)=>[x.nom,e0[i].cur,x.cur])].map(r=>`<tr class="num"><td>${E(r[0])}</td><td>${$$(r[1])}</td><td>${$$(r[2])}</td><td>${sg(r[2]-r[1])}</td></tr>`).join('')}</table></div>
+ ${an?`<h2>Au fil de l’année</h2>${courbes()}`:''}
+ <h2>Habitudes et objectifs perso</h2><div class="list">${hs.map(({h,b})=>`<div class="row"><div class="top"><div class="txt"><b>${nh(h)}</b><span class="s">${pl(b.total,'fois').replace('foiss','fois')} au total${b.dus?`, objectif tenu ${b.faits} période${b.faits>1?'s':''} sur ${b.dus}`:''}</span></div>${st(b.st)}</div>${bande(b)}</div>`).join('')}${TOT.map(o=>{const t=bilanTot(o,a,b),x=bilanTot(o);return `<div class="row"><div class="top"><div class="txt"><b>${nh(o)}</b><span class="s num">${an?`${qte(t.v,o)} sur ${qte(o.but,o)}`:`${qte(t.v,o)} ce trimestre, ${qte(x.v,o)} sur ${qte(o.but,o)} depuis le début`}</span></div>${st(x.st)}</div>${bar(x.p,x.t)}</div>`}).join('')}</div>
+ <h2>Souvenirs</h2>${souvenirs(a,b)}
+ <h2>Vos mots</h2><div class="list" style="padding:14px;display:grid;gap:14px"><label>Ce dont on est fiers<textarea id="fiers">${E(w.fiers)}</textarea></label><label>Ce qu’on change pour la suite<textarea id="change">${E(w.change)}</textarea></label><button class="btn noprint" data-a="mots">Enregistrer</button></div>
+ <div class="acts noprint" style="margin-top:16px"><button class="btn alt" data-a="imprimer">Imprimer ou PDF</button><button class="btn alt" data-a="copie">Copie de sauvegarde</button></div>`)}
+};
+function souvenirs(a,b,max=99){const s=L.filter(e=>e.note&&[...HAB,...TOT].some(h=>h.id===e.type)&&e.date>=a&&e.date<=b).sort(parDate).reverse().slice(0,max);
+ return `<div class="list">${s.map(e=>`<div class="row"><b style="font-weight:600">${E(e.note)}</b><p class="s">${nh([...HAB,...TOT].find(h=>h.id===e.type))}, ${dt(e.date)}</p></div>`).join('')||'<div class="row s">Les notes ajoutées à vos activités apparaîtront ici.</div>'}</div>`}
+function courbes(){
+ const ds=[...new Set(de('solde').map(e=>e.date).filter(d=>d>=DEBUT))];
+ if(!ds.length)return '<div class="list"><div class="row s">Le graphique apparaîtra après votre première mise à jour de solde.</div></div>';
+ const x=[...new Set([...ds,auj()])].sort(),dep=dette().dep,e0=EPA.reduce((s,a)=>s+(R.debut[a.id]||0),0);
+ const s1=[[DEBUT,dep],...x.filter(d=>d>DEBUT).map(d=>[d,dette(d).cur])],s2=[[DEBUT,e0],...x.filter(d=>d>DEBUT).map(d=>[d,epargne(d).reduce((s,a)=>s+a.cur,0)])];
+ return `<div class="list"><div class="row chart">${courbe(s1,0,$$,'Dettes')}</div><div class="row chart">${courbe(s2,EPA.reduce((s,a)=>s+a.but,0),$$,'Épargne totale')}</div></div>`}
+function courbe(pts,cible,fmt,titre){
+ const W=340,H=130,g=4,h=22,max=Math.max(...pts.map(p=>p[1]),cible||0)*1.08||1;
+ const X=d=>g+(U(d)-U(DEBUT))/(U(FIN)-U(DEBUT))*(W-2*g),Y=v=>8+(1-v/max)*(H-8-h),der=pts[pts.length-1];
+ return `<h3>${titre} : <span class="num">${fmt(der[1])}</span></h3><p class="s">Cible : ${fmt(cible)}. Touchez un point pour le détail.</p>
+ <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${titre}, de ${fmt(pts[0][1])} à ${fmt(der[1])}"><line x1="${g}" x2="${W-g}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink2)" stroke-opacity=".5"/>
+ ${cible?`<line x1="${g}" x2="${W-g}" y1="${Y(cible)}" y2="${Y(cible)}" stroke="var(--ink2)" stroke-dasharray="4 4"/>`:''}
+ <polyline points="${pts.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')}" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linejoin="round"/>
+ ${pts.map((p,i)=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${i===pts.length-1?4.5:3}" fill="var(--acc)" stroke="var(--card)" stroke-width="1.5"/><circle cx="${X(p[0])}" cy="${Y(p[1])}" r="12" fill="transparent" data-a="point" data-id="${E(dt(p[0])+' : '+fmt(p[1]))}"><title>${E(dt(p[0])+' : '+fmt(p[1]))}</title></circle>`).join('')}
+ ${['janv.','avr.','juill.','oct.'].map((m,i)=>`<text x="${X(PER.tri[i].a)}" y="${H-4}" font-size="11" fill="var(--ink2)">${m}</text>`).join('')}</svg>`}
+
+function dessiner(){
+ if(!ESSAI&&moi&&!R.membres[moi]&&!$('dlg').open)quiEtesVous();
+ // Ne pas effacer un texte de bilan en cours d'écriture quand l'autre personne enregistre quelque chose.
+ if(document.activeElement?.tagName==='TEXTAREA'&&$('app').contains(document.activeElement))return;
+ $('app').innerHTML=P[page]();
+ $('nav').hidden=false;
+ $('nav').innerHTML=[['accueil','Accueil'],['argent','Argent'],['famille','Famille'],['perso','Perso'],['bilan','Bilan']].map(([k,n])=>`<button data-a="page" data-id="${k}" ${k===page?'aria-current="page"':''}>${I(k)}${n}</button>`).join('');
+}
+function connexion(msg=''){
+ $('nav').hidden=true;$('dlg').close();
+ $('app').innerHTML=`<form class="login" id="fconn"><h1>Nos objectifs 2027</h1><label>Courriel<input id="mail" type="email" autocomplete="username" required></label><label>Mot de passe<input id="mdp" type="password" autocomplete="current-password" required></label><p class="st bad" role="alert">${msg}</p><button class="btn">Se connecter</button><button type="button" class="btn alt" data-a="oubli">Mot de passe oublié</button></form>`;
+}
+let tm;const dire=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>t.classList.remove('on'),3200)};
+const feuille=h=>{const d=$('dlg');d.innerHTML=h;if(!d.open)d.showModal()};
+const ht=t=>`<div class="top"><h3 style="flex:1">${E(t)}</h3><button type="button" class="icon" data-a="fermer" aria-label="Fermer">${I('x')}</button></div>`;
+const champDate=v=>`<label>Date<input name="date" type="date" min="${DEBUT}" max="${FIN}" value="${v||auj()}" required></label>`;
+const compte=id=>R.cartes.find(c=>c.id===id)||EPA.find(a=>a.id===id);
+
+function formAjout(id){const h=HAB.find(x=>x.id===id);
+ feuille(`<form class="sheet" data-f="hab" data-id="${id}">${ht(h.nom)}${champDate()}<label>Note (facultatif)<input name="note" maxlength="200" placeholder="${h.ex||'Un petit souvenir'}"></label><button class="btn">C’est fait</button></form>`)}
+function formQte(id){const o=TOT.find(x=>x.id===id);
+ feuille(`<form class="sheet" data-f="qte" data-id="${id}">${ht(o.nom)}<label>Quantité à ajouter${o.unite?` (${E(o.unite)})`:''}<input name="montant" inputmode="decimal" value="1" required></label>${champDate()}<label>Note (facultatif)<input name="note" maxlength="200"></label><button class="btn">Ajouter</button></form>`)}
+function formObjectif(id,qui){const o=L.find(e=>e.id===id&&e.type==='objectif')||{qui:qui||'Famille',genre:'hab',f:'sem',n:1},op=(v,t,c)=>`<option value="${v}" ${v===c?'selected':''}>${t}</option>`;
+ feuille(`<form class="sheet" data-f="obj" data-id="${id||''}">${ht(id?'Modifier l’objectif':'Nouvel objectif')}
+ <label>Objectif<input name="nom" maxlength="50" required value="${E(o.nom)}" placeholder="Marcher, lire, méditer…"></label>
+ <label>Pour qui<select name="qui">${op('Ferry','Ferry',o.qui)}${op('Dominique','Dominique',o.qui)}${op('Famille','Toute la famille',o.qui)}</select></label>
+ ${id?`<input type="hidden" name="genre" value="${o.genre}">`:`<label>Comment le suivre<select name="genre">${op('hab','Une habitude à répéter',o.genre)}${op('total','Un total à atteindre en 2027',o.genre)}</select></label>`}
+ <div class="acts" data-g="hab" style="flex-wrap:nowrap" ${o.genre==='hab'?'':'hidden'}><label style="flex:1">Fois<input name="n" type="number" min="1" max="31" inputmode="numeric" value="${o.n||1}"></label><label style="flex:2">Fréquence<select name="f">${Object.entries(FREQ).map(([k,t])=>op(k,t,o.f)).join('')}</select></label></div>
+ <div class="acts" data-g="total" style="flex-wrap:nowrap" ${o.genre==='total'?'':'hidden'}><label style="flex:1">Total visé<input name="but" inputmode="decimal" value="${o.but??''}"></label><label style="flex:1">Unité<input name="unite" maxlength="15" value="${E(o.unite)}" placeholder="livres, km…"></label></div>
+ <button class="btn">Enregistrer</button>${id?`<button type="button" class="btn danger" data-a="supprObj" data-id="${id}">Supprimer l’objectif</button>`:''}</form>`)}
+function formSolde(id){const c=compte(id),carte=!EPA.some(a=>a.id===id);
+ feuille(`<form class="sheet" data-f="solde" data-id="${id}">${ht(c.nom)}<label>${carte?'Solde restant à payer':'Solde total du compte'} ($)<input name="montant" inputmode="decimal" required placeholder="${Math.round(solde(id,carte?c.depart:R.debut[id]||0))}"></label>${champDate()}<p class="s">Entrez le solde au complet, pas seulement le montant versé.</p><button class="btn">Enregistrer</button></form>`)}
+function formEcran(){feuille(`<form class="sheet" data-f="ecran">${ht('Temps d’écran moyen par jour')}<div class="acts" style="flex-wrap:nowrap"><label>Heures<input name="h" type="number" min="0" max="23" inputmode="numeric" required></label><label>Minutes<input name="m" type="number" min="0" max="59" inputmode="numeric" value="0"></label></div>${champDate()}<p class="s">iPhone : Réglages, Temps d’écran. Android : Paramètres, Bien-être numérique.</p><button class="btn">Enregistrer</button></form>`)}
+function detail(id){
+ const s=id.startsWith('solde:'),k=s?id.slice(6):id;
+ const es=(s?de('solde').filter(e=>e.compte===k):de(k)).reverse(),nom=s?compte(k).nom:k==='ecran'?'Temps d’écran':[...HAB,...TOT].find(h=>h.id===k).nom,tot=TOT.find(o=>o.id===k),mien=L.some(e=>e.id===k&&e.type==='objectif');
+ feuille(`<div class="sheet">${ht(nom)}<div>${es.map(e=>`<div class="row top" style="padding:8px 0"><div class="txt"><b class="num">${s?$$(e.montant):k==='ecran'?hm(e.montant)+' par jour':tot?'+ '+qte(e.montant,tot)+(e.note?' : '+E(e.note):''):E(e.note)||'Fait'}</b><span class="s">${dt(e.date)}${R.membres[e.par]?', par '+E(R.membres[e.par]):''}</span></div><button class="btn danger" data-a="suppr" data-id="${E(e.id)}" data-r="${E(id)}">Supprimer</button></div>`).join('')||'<p class="s">Rien d’inscrit pour l’instant.</p>'}</div>${mien?`<button class="btn alt" data-a="modif" data-id="${k}">Modifier l’objectif</button>`:''}</div>`)}
+const ligneCarte=c=>`<div class="carte" data-c="${E(c.id)}"><label>Carte<input name="nom" value="${E(c.nom)}" maxlength="40"></label><label>Solde ($)<input name="dep" inputmode="decimal" value="${c.depart??''}"></label><label>Taux %<input name="taux" inputmode="decimal" value="${c.taux??''}"></label><button type="button" class="btn danger" style="padding:0" data-a="oter" aria-label="Retirer la carte">${I('x')}</button></div>`;
+function reglages(){feuille(`<form class="sheet" data-f="reg">${ht('Réglages')}<div><b>Cartes de crédit au 1ᵉʳ janvier</b><p class="s">Nom et solde seulement. N’entrez jamais de numéro de carte.</p></div><div id="cartes" style="display:grid;gap:10px">${R.cartes.map(ligneCarte).join('')}</div><button type="button" class="btn alt" data-a="carte">Ajouter une carte</button>
+ <b>Déjà épargné au 1ᵉʳ janvier</b>${EPA.map(a=>`<label>${a.nom} ($)<input name="d_${a.id}" inputmode="decimal" value="${R.debut[a.id]||0}"></label>`).join('')}
+ <label>Cible de temps d’écran, en minutes par jour<input name="cible" inputmode="numeric" value="${R.ecranCible??''}" placeholder="Vide : 25 % de moins que la 1re mesure"></label>
+ <button class="btn">Enregistrer</button>${ESSAI?'':'<button type="button" class="btn danger" data-a="sortir">Se déconnecter</button>'}</form>`)}
+function quiEtesVous(){feuille(`<div class="sheet"><h3>Qui utilise ce compte ?</h3><div class="acts"><button class="btn" data-a="qui" data-id="Ferry">Ferry</button><button class="btn" data-a="qui" data-id="Dominique">Dominique</button></div></div>`)}
+
+const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const ajouter=e=>store.set(nid(),{...e,par:moi,cree:Date.now()});
+const A={
+ page(id){page=id;dessiner();scrollTo(0,0)},tri(id){tri=id;triChoisi=true;dessiner()},
+ qv(id){quiVu=id;dessiner()},quantite:formQte,modif(id){formObjectif(id)},objectif(_,b){formObjectif(null,b.dataset.qui)},
+ supprObj(id,b){if(b.dataset.ok){$('dlg').close();store.del(id);dire('Objectif supprimé')}else{b.dataset.ok=1;b.textContent='Confirmer : supprimer cet objectif et son suivi'}},
+ ajout:formAjout,solde:formSolde,ecran:formEcran,detail,reglages,fermer(){$('dlg').close()},
+ suppr(id,b){if(b.dataset.ok){store.del(id);const r=b.dataset.r;setTimeout(()=>detail(r),60)}else{b.dataset.ok=1;b.textContent='Confirmer'}},
+ carte(){$('cartes').insertAdjacentHTML('beforeend',ligneCarte({id:nid(),nom:''}))},oter(_,b){b.closest('.carte').remove()},
+ point:dire,imprimer(){print()},exemple(){store.exemple()},finex(){store.fin()},sortir(){$('dlg').close();store.sortir()},
+ qui(id){$('dlg').close();R.membres[moi]=id;store.set('reglages',{membres:{[moi]:id}},true)},
+ mots(){const d={type:'bilan',fiers:$('fiers').value,change:$('change').value,date:auj()};document.activeElement?.blur();store.set('bilan-'+tri,d);dire('Enregistré')},
+ copie(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({reglages:R,entrees:L},null,1)],{type:'application/json'}));a.download=`objectifs-2027-${reel()}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2e3)},
+ async oubli(){const m=$('mail').value.trim();if(!m)return dire('Entrez d’abord votre courriel.');try{await store.oubli(m);dire('Courriel envoyé.')}catch{dire('Envoi impossible. Vérifiez le courriel.')}}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a]?.(b.dataset.id,b);else if(e.target===$('dlg')&&R.membres!==undefined&&(ESSAI||R.membres[moi]))$('dlg').close()});
+document.addEventListener('submit',async ev=>{ev.preventDefault();const f=ev.target;
+ if(f.id==='fconn'){try{await store.entrer($('mail').value.trim(),$('mdp').value)}catch(e){connexion(e.code==='auth/network-request-failed'?'Pas de connexion Internet.':'Courriel ou mot de passe incorrect.')}return}
+ const v=Object.fromEntries(new FormData(f)),k=f.dataset.f,id=f.dataset.id;
+ if(k==='hab')ajouter({type:id,date:v.date,note:v.note.trim()});
+ if(k==='solde'){const m=nb(v.montant);if(m===null||m<0)return dire('Entrez un montant valide.');ajouter({type:'solde',compte:id,montant:m,date:v.date})}
+ if(k==='qte'){const m=nb(v.montant);if(m===null||m<=0)return dire('Entrez une quantité valide.');ajouter({type:id,montant:m,date:v.date,note:v.note.trim()})}
+ if(k==='obj'){
+  const vieux=L.find(e=>e.id===id),o={type:'objectif',nom:v.nom.trim(),qui:v.qui,genre:v.genre,depuis:vieux?.depuis||auj(),cree:vieux?.cree||Date.now(),par:vieux?vieux.par:moi};
+  if(!o.nom)return dire('Donnez un nom à l’objectif.');
+  if(o.genre==='hab'){o.n=Math.round(+v.n);o.f=v.f;if(!(o.n>=1&&o.n<=31))return dire('Entrez un nombre de fois, de 1 à 31.')}
+  else{o.but=nb(v.but);o.unite=v.unite.trim();if(!(o.but>0))return dire('Entrez le total visé.')}
+  store.set(id||nid(),o);if(QUI.includes(o.qui))quiVu=o.qui}
+ if(k==='ecran'){const m=(+v.h||0)*60+(+v.m||0);if(!m)return dire('Entrez une durée.');ajouter({type:'ecran',montant:m,date:v.date})}
+ if(k==='reg'){
+  const cs=[...f.querySelectorAll('.carte')].map(c=>{const g=n=>c.querySelector(`[name=${n}]`).value;return{id:c.dataset.c,nom:g('nom').trim()||'Carte',depart:nb(g('dep')),taux:nb(g('taux'))}});
+  if(cs.some(c=>c.depart===null||c.depart<0||(c.taux!==null&&(c.taux<0||c.taux>100))))return dire('Vérifiez les soldes et les taux.');
+  store.set('reglages',{cartes:cs,debut:Object.fromEntries(EPA.map(a=>[a.id,Math.max(0,nb(v['d_'+a.id])||0)])),ecranCible:nb(v.cible)||null},true)}
+ $('dlg').close();dire('Enregistré')});
+document.addEventListener('change',e=>{if(e.target.name==='genre')e.target.form.querySelectorAll('[data-g]').forEach(d=>d.hidden=d.dataset.g!==e.target.value)});
+$('dlg').addEventListener('cancel',e=>{if(!ESSAI&&moi&&!R.membres[moi])e.preventDefault()});
+
+/* ---------- Données fictives pour l'essai ---------- */
+function donneesExemple(){
+ const jour='2027-06-16',docs={reglages:{cartes:[{id:'v',nom:'Carte A',depart:7000,taux:20.99},{id:'m',nom:'Carte B',depart:5000,taux:12.9}],debut:{epargne:300,celi:0,reer:500}}};let n=0;
+ const a=(type,date,x={})=>{if(date<=jour)docs['x'+n++]={type,date,cree:n,...x}};
+ PER.sem.forEach((s,i)=>{const d=U(s.a);for(let j=0;j<(i%6===4?2:3+i%2);j++)a('souper',D(d+j*2));if(i%5!==3)a('activite',D(d+5),{note:i%4?'':['Soirée jeux de société','Biscuits maison','Casse-tête'][i%3]});if(i%3)a('bouger',D(d+6),{note:i%7===2?'Marche au bord du fleuve':''});for(let j=0;j<(i%2?2:1);j++)a('sansecran',D(d+1+j));if(i%2===0)a('ecran',D(d+6),{montant:255-i*4+(i%4)*5})});
+ [6500,6000,5200,4600,3900].forEach((m,i)=>a('solde',`2027-0${i+2}-01`,{compte:'v',montant:m}));[4700,4400,4000,3600,3100].forEach((m,i)=>a('solde',`2027-0${i+2}-01`,{compte:'m',montant:m}));
+ [700,1100,1500,1900,2300].forEach((m,i)=>a('solde',`2027-0${i+2}-02`,{compte:'epargne',montant:m}));[300,600,900,1200,1500].forEach((m,i)=>a('solde',`2027-0${i+2}-02`,{compte:'celi',montant:m}));[850,1200,1550,1900,2250].forEach((m,i)=>a('solde',`2027-0${i+2}-02`,{compte:'reer',montant:m}));
+ [1,2,3,4,5].forEach(m=>{a('cinema',`2027-0${m}-16`,{note:m===2?'Film choisi par les enfants':''});if(m!==3)a('budget',`2027-0${m}-28`)});
+ a('parents','2027-02-13',{note:'Souper à deux'});a('parents','2027-03-20',{note:'Café et librairie'});a('sortie','2027-03-06',{note:'Cabane à sucre'});a('sortie','2027-05-22',{note:'Pique-nique au parc'});a('livre','2027-03-12',{note:'Premier livre de l’année'});a('projet','2027-03-27',{note:'Peinture du salon'});
+ docs.ob1={type:'objectif',genre:'hab',nom:'Marche rapide',qui:'Dominique',f:'sem',n:2,depuis:DEBUT,cree:1};docs.ob2={type:'objectif',genre:'total',nom:'Livres lus',qui:'Dominique',but:6,unite:'livres',depuis:DEBUT,cree:2};
+ PER.sem.forEach((s,i)=>{a('ob1',D(U(s.a)+1));if(i%4)a('ob1',D(U(s.a)+4))});['2027-02-08','2027-04-02','2027-05-30'].forEach(d=>a('ob2',d,{montant:1}));
+ return{jour,docs}}
+
+if(ESSAI){store=local();store.maj()}
+else enLigne().catch(e=>{console.error(e);$('app').innerHTML='<div class="login"><h1>Connexion impossible</h1><p>Vérifiez Internet et le contenu de config.js, puis rechargez la page.</p></div>'});
+</script>
+</body>
+</html>
